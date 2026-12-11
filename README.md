@@ -1,8 +1,8 @@
 # SystemLab
 
-SystemLab is a browser-based cloud architecture simulator. Build a topology, send repeatable traffic through it, and inspect how latency, throughput, queues, and availability change as components fail or recover.
+A browser-based simulator for learning cloud architecture. Build a topology, run repeatable traffic and inspect latency, throughput, queues and failures. It runs locally in the browser and does not provision real cloud resources.
 
-[Architecture decisions](ARCHITECTURE.md) · [Verification report](TEST-REPORT.md) · [Portfolio and interview guide](PORTFOLIO.md)
+[Architecture decisions](ARCHITECTURE.md) · [Verification report](TEST-REPORT.md) · [Project walkthrough](PORTFOLIO.md)
 
 ## Features
 
